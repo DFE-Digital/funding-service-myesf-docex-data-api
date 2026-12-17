@@ -114,16 +114,16 @@
     <PackageReference Include="Mapster" Version="10.0.13" />
     <PackageReference Include="Mapster.DependencyInjection" Version="10.0.13" />
     <PackageReference Include="Microsoft.AspNetCore.DataProtection" Version="10.0.13" />
-    <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.3.13" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.3.15" />
     <PackageReference Include="Microsoft.Azure.ServiceBus" Version="5.1.1" />
     <PackageReference Include="Microsoft.Extensions.Http" Version="10.0.13" />
     <PackageReference Include="nClam" Version="9.0.0" />
-    <PackageReference Include="Pds.Core.BulkJobs" Version="4.0.0" />
+    <PackageReference Include="Pds.Core.BulkJobs" Version="4.0.2" />
     <PackageReference Include="Pds.Core.Common" Version="2.0.0" />
-    <PackageReference Include="Pds.Core.DfESignIn.ImplicitFlow" Version="5.0.2" />
-    <PackageReference Include="Pds.Core.Notification" Version="2.1.0" />
-    <PackageReference Include="Pds.Core.Caching" Version="4.0.0" />
-    <PackageReference Include="Pds.Core.DistributedLocks" Version="2.0.0" />
+    <PackageReference Include="Pds.Core.DfESignIn.ImplicitFlow" Version="6.0.2" />
+    <PackageReference Include="Pds.Core.Notification" Version="3.0.1" />
+    <PackageReference Include="Pds.Core.Caching" Version="4.0.2" />
+    <PackageReference Include="Pds.Core.DistributedLocks" Version="2.0.1" />
     <PackageReference Include="System.Linq.Async" Version="7.0.1" />
     <PackageReference Include="System.Security.Cryptography.Xml" Version="10.0.13" />
     <PackageReference Include="WindowsAzure.Storage" Version="9.3.3" />
@@ -133,7 +133,7 @@
     </PackageReference>
     <PackageReference Include="Pds.Core.CodeAnalysis.StyleCop" Version="2.0.0" />
     <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.13" />
-    <PackageReference Include="Pds.Services.Common" Version="2.0.1" />
+    <PackageReference Include="Pds.Services.Common" Version="2.0.4" />
   </ItemGroup>
 
   <ItemGroup>

@@ -50,9 +50,6 @@
 			"type": "string",
 			"defaultValue": "RootManagedAccessKey"
 		},
-		"sharedCosmosEncryptionKey": {
-			"type": "string"
-		},
 		"iexBlobStorageAccountName": {
 			"type": "string"
 		},
@@ -377,7 +374,7 @@
 							},
 							{
 								"name": "DocumentExchangeServices:CosmosDb:DataEncryptionKey",
-								"value": "[parameters('sharedCosmosEncryptionKey')]"
+								"value": "[concat('@Microsoft.KeyVault(VaultName=', parameters('sharedKeyVaultName'), ';SecretName=DocexCosmosEncryptionKey)')]"
 							},
 							{
 								"name": "DocumentExchangeServices:AgencyService:ServiceBaseURL",
